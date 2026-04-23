@@ -1,0 +1,16 @@
+# virtualenv
+venv/
+.venv/
+
+# python 
+__pycache__/
+*.pyc
+
+# pytest
+.pytest_cache/
+
+# базы данных
+*.db
+
+# vscode
+.vscode/
